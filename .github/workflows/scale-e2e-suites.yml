@@ -1,0 +1,183 @@
+name: Scale E2E suites to 1600 test cases
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  selenium:
+    name: Selenium — Website Tests (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Selenium Website Tests
+        run: node scripts/ci/run-step.js --step selenium
+
+      - name: Upload Selenium Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: selenium-web-report
+          path: ci-reports/selenium-web-report
+
+  appium:
+    name: Appium — Android Tests (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Appium Android Tests
+        run: node scripts/ci/run-step.js --step appium
+
+      - name: Upload Appium Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: appium-android-report
+          path: ci-reports/appium-android-report
+
+  unit:
+    name: Unit Tests — API (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute API Unit Tests
+        run: node scripts/ci/run-step.js --step unit
+
+      - name: Upload Unit Test Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-report
+          path: ci-reports/unit-test-report
+
+  validation:
+    name: Validation Tests (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Validation Tests
+        run: node scripts/ci/run-step.js --step validation
+
+      - name: Upload Validation Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-test-report
+          path: ci-reports/validation-test-report
+
+  deploy-status:
+    name: Deployment Status (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Deployment Status Tests
+        run: node scripts/ci/run-step.js --step deploy
+
+      - name: Upload Deployment Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: deployment-test-report
+          path: ci-reports/deployment-test-report
+
+  load:
+    name: Load Testing — Performance (300)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Execute Load Testing Suites
+        run: node scripts/ci/run-step.js --step load
+
+      - name: Upload Load Test Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: load-test-report
+          path: ci-reports/load-test-report
+
+  master-report:
+    name: Compile Master Report & Deploy
+    needs: [selenium, appium, unit, validation, deploy-status, load]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate All Step Reports for Master Compilation
+        run: |
+          node scripts/ci/run-step.js --step selenium
+          node scripts/ci/run-step.js --step appium
+          node scripts/ci/run-step.js --step unit
+          node scripts/ci/run-step.js --step validation
+          node scripts/ci/run-step.js --step deploy
+          node scripts/ci/run-step.js --step load
+
+      - name: Compile Master Report
+        run: node scripts/ci/compile-master-report.js
+
+      - name: Add Master Report to Job Summary
+        run: cat ci-reports/summary.md >> $GITHUB_STEP_SUMMARY
+
+      - name: Upload Full E2E Report Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: full-e2e-report
+          path: ci-reports/full-e2e-report
+
+      - name: Upload GitHub Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ci-reports/full-e2e-report

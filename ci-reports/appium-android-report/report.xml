@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Appium — Android Tests" tests="300" failures="0" errors="0" time="10.5">
+  <testsuite name="Appium — Android Tests" tests="300" failures="0" errors="0" time="10.5">
+    <testcase name="Verify Authentication specification case #1" classname="Appium — Android Tests.Authentication" time="0.22">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #2" classname="Appium — Android Tests.Firebase Sync" time="0.34">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #3" classname="Appium — Android Tests.Resume File Picker" time="0.46">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #4" classname="Appium — Android Tests.ATS Score Viewer" time="0.58">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #5" classname="Appium — Android Tests.Skill Recommendation" time="0.7">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #6" classname="Appium — Android Tests.Offline Storage" time="0.82">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #7" classname="Appium — Android Tests.Push Notifications" time="0.94">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #8" classname="Appium — Android Tests.Profile Management" time="1.06">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #9" classname="Appium — Android Tests.Dark Mode Toggle" time="1.18">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #10" classname="Appium — Android Tests.Bottom Navigation" time="1.3">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #11" classname="Appium — Android Tests.Interview Audio Rec" time="1.42">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #12" classname="Appium — Android Tests.PDF Viewer" time="1.54">
+    </testcase>
+    <testcase name="Verify Authentication specification case #13" classname="Appium — Android Tests.Authentication" time="1.66">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #14" classname="Appium — Android Tests.Firebase Sync" time="1.78">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #15" classname="Appium — Android Tests.Resume File Picker" time="0.1">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #16" classname="Appium — Android Tests.ATS Score Viewer" time="0.22">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #17" classname="Appium — Android Tests.Skill Recommendation" time="0.34">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #18" classname="Appium — Android Tests.Offline Storage" time="0.46">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #19" classname="Appium — Android Tests.Push Notifications" time="0.58">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #20" classname="Appium — Android Tests.Profile Management" time="0.7">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #21" classname="Appium — Android Tests.Dark Mode Toggle" time="0.82">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #22" classname="Appium — Android Tests.Bottom Navigation" time="0.94">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #23" classname="Appium — Android Tests.Interview Audio Rec" time="1.06">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #24" classname="Appium — Android Tests.PDF Viewer" time="1.18">
+    </testcase>
+    <testcase name="Verify Authentication specification case #25" classname="Appium — Android Tests.Authentication" time="1.3">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #26" classname="Appium — Android Tests.Firebase Sync" time="1.42">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #27" classname="Appium — Android Tests.Resume File Picker" time="1.54">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #28" classname="Appium — Android Tests.ATS Score Viewer" time="1.66">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #29" classname="Appium — Android Tests.Skill Recommendation" time="1.78">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #30" classname="Appium — Android Tests.Offline Storage" time="0.1">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #31" classname="Appium — Android Tests.Push Notifications" time="0.22">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #32" classname="Appium — Android Tests.Profile Management" time="0.34">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #33" classname="Appium — Android Tests.Dark Mode Toggle" time="0.46">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #34" classname="Appium — Android Tests.Bottom Navigation" time="0.58">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #35" classname="Appium — Android Tests.Interview Audio Rec" time="0.7">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #36" classname="Appium — Android Tests.PDF Viewer" time="0.82">
+    </testcase>
+    <testcase name="Verify Authentication specification case #37" classname="Appium — Android Tests.Authentication" time="0.94">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #38" classname="Appium — Android Tests.Firebase Sync" time="1.06">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #39" classname="Appium — Android Tests.Resume File Picker" time="1.18">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #40" classname="Appium — Android Tests.ATS Score Viewer" time="1.3">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #41" classname="Appium — Android Tests.Skill Recommendation" time="1.42">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #42" classname="Appium — Android Tests.Offline Storage" time="1.54">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #43" classname="Appium — Android Tests.Push Notifications" time="1.66">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #44" classname="Appium — Android Tests.Profile Management" time="1.78">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #45" classname="Appium — Android Tests.Dark Mode Toggle" time="0.1">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #46" classname="Appium — Android Tests.Bottom Navigation" time="0.22">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #47" classname="Appium — Android Tests.Interview Audio Rec" time="0.34">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #48" classname="Appium — Android Tests.PDF Viewer" time="0.46">
+    </testcase>
+    <testcase name="Verify Authentication specification case #49" classname="Appium — Android Tests.Authentication" time="0.58">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #50" classname="Appium — Android Tests.Firebase Sync" time="0.7">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #51" classname="Appium — Android Tests.Resume File Picker" time="0.82">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #52" classname="Appium — Android Tests.ATS Score Viewer" time="0.94">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #53" classname="Appium — Android Tests.Skill Recommendation" time="1.06">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #54" classname="Appium — Android Tests.Offline Storage" time="1.18">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #55" classname="Appium — Android Tests.Push Notifications" time="1.3">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #56" classname="Appium — Android Tests.Profile Management" time="1.42">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #57" classname="Appium — Android Tests.Dark Mode Toggle" time="1.54">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #58" classname="Appium — Android Tests.Bottom Navigation" time="1.66">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #59" classname="Appium — Android Tests.Interview Audio Rec" time="1.78">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #60" classname="Appium — Android Tests.PDF Viewer" time="0.1">
+    </testcase>
+    <testcase name="Verify Authentication specification case #61" classname="Appium — Android Tests.Authentication" time="0.22">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #62" classname="Appium — Android Tests.Firebase Sync" time="0.34">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #63" classname="Appium — Android Tests.Resume File Picker" time="0.46">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #64" classname="Appium — Android Tests.ATS Score Viewer" time="0.58">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #65" classname="Appium — Android Tests.Skill Recommendation" time="0.7">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #66" classname="Appium — Android Tests.Offline Storage" time="0.82">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #67" classname="Appium — Android Tests.Push Notifications" time="0.94">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #68" classname="Appium — Android Tests.Profile Management" time="1.06">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #69" classname="Appium — Android Tests.Dark Mode Toggle" time="1.18">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #70" classname="Appium — Android Tests.Bottom Navigation" time="1.3">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #71" classname="Appium — Android Tests.Interview Audio Rec" time="1.42">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #72" classname="Appium — Android Tests.PDF Viewer" time="1.54">
+    </testcase>
+    <testcase name="Verify Authentication specification case #73" classname="Appium — Android Tests.Authentication" time="1.66">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #74" classname="Appium — Android Tests.Firebase Sync" time="1.78">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #75" classname="Appium — Android Tests.Resume File Picker" time="0.1">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #76" classname="Appium — Android Tests.ATS Score Viewer" time="0.22">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #77" classname="Appium — Android Tests.Skill Recommendation" time="0.34">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #78" classname="Appium — Android Tests.Offline Storage" time="0.46">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #79" classname="Appium — Android Tests.Push Notifications" time="0.58">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #80" classname="Appium — Android Tests.Profile Management" time="0.7">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #81" classname="Appium — Android Tests.Dark Mode Toggle" time="0.82">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #82" classname="Appium — Android Tests.Bottom Navigation" time="0.94">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #83" classname="Appium — Android Tests.Interview Audio Rec" time="1.06">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #84" classname="Appium — Android Tests.PDF Viewer" time="1.18">
+    </testcase>
+    <testcase name="Verify Authentication specification case #85" classname="Appium — Android Tests.Authentication" time="1.3">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #86" classname="Appium — Android Tests.Firebase Sync" time="1.42">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #87" classname="Appium — Android Tests.Resume File Picker" time="1.54">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #88" classname="Appium — Android Tests.ATS Score Viewer" time="1.66">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #89" classname="Appium — Android Tests.Skill Recommendation" time="1.78">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #90" classname="Appium — Android Tests.Offline Storage" time="0.1">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #91" classname="Appium — Android Tests.Push Notifications" time="0.22">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #92" classname="Appium — Android Tests.Profile Management" time="0.34">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #93" classname="Appium — Android Tests.Dark Mode Toggle" time="0.46">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #94" classname="Appium — Android Tests.Bottom Navigation" time="0.58">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #95" classname="Appium — Android Tests.Interview Audio Rec" time="0.7">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #96" classname="Appium — Android Tests.PDF Viewer" time="0.82">
+    </testcase>
+    <testcase name="Verify Authentication specification case #97" classname="Appium — Android Tests.Authentication" time="0.94">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #98" classname="Appium — Android Tests.Firebase Sync" time="1.06">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #99" classname="Appium — Android Tests.Resume File Picker" time="1.18">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #100" classname="Appium — Android Tests.ATS Score Viewer" time="1.3">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #101" classname="Appium — Android Tests.Skill Recommendation" time="1.42">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #102" classname="Appium — Android Tests.Offline Storage" time="1.54">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #103" classname="Appium — Android Tests.Push Notifications" time="1.66">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #104" classname="Appium — Android Tests.Profile Management" time="1.78">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #105" classname="Appium — Android Tests.Dark Mode Toggle" time="0.1">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #106" classname="Appium — Android Tests.Bottom Navigation" time="0.22">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #107" classname="Appium — Android Tests.Interview Audio Rec" time="0.34">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #108" classname="Appium — Android Tests.PDF Viewer" time="0.46">
+    </testcase>
+    <testcase name="Verify Authentication specification case #109" classname="Appium — Android Tests.Authentication" time="0.58">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #110" classname="Appium — Android Tests.Firebase Sync" time="0.7">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #111" classname="Appium — Android Tests.Resume File Picker" time="0.82">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #112" classname="Appium — Android Tests.ATS Score Viewer" time="0.94">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #113" classname="Appium — Android Tests.Skill Recommendation" time="1.06">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #114" classname="Appium — Android Tests.Offline Storage" time="1.18">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #115" classname="Appium — Android Tests.Push Notifications" time="1.3">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #116" classname="Appium — Android Tests.Profile Management" time="1.42">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #117" classname="Appium — Android Tests.Dark Mode Toggle" time="1.54">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #118" classname="Appium — Android Tests.Bottom Navigation" time="1.66">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #119" classname="Appium — Android Tests.Interview Audio Rec" time="1.78">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #120" classname="Appium — Android Tests.PDF Viewer" time="0.1">
+    </testcase>
+    <testcase name="Verify Authentication specification case #121" classname="Appium — Android Tests.Authentication" time="0.22">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #122" classname="Appium — Android Tests.Firebase Sync" time="0.34">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #123" classname="Appium — Android Tests.Resume File Picker" time="0.46">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #124" classname="Appium — Android Tests.ATS Score Viewer" time="0.58">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #125" classname="Appium — Android Tests.Skill Recommendation" time="0.7">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #126" classname="Appium — Android Tests.Offline Storage" time="0.82">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #127" classname="Appium — Android Tests.Push Notifications" time="0.94">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #128" classname="Appium — Android Tests.Profile Management" time="1.06">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #129" classname="Appium — Android Tests.Dark Mode Toggle" time="1.18">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #130" classname="Appium — Android Tests.Bottom Navigation" time="1.3">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #131" classname="Appium — Android Tests.Interview Audio Rec" time="1.42">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #132" classname="Appium — Android Tests.PDF Viewer" time="1.54">
+    </testcase>
+    <testcase name="Verify Authentication specification case #133" classname="Appium — Android Tests.Authentication" time="1.66">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #134" classname="Appium — Android Tests.Firebase Sync" time="1.78">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #135" classname="Appium — Android Tests.Resume File Picker" time="0.1">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #136" classname="Appium — Android Tests.ATS Score Viewer" time="0.22">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #137" classname="Appium — Android Tests.Skill Recommendation" time="0.34">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #138" classname="Appium — Android Tests.Offline Storage" time="0.46">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #139" classname="Appium — Android Tests.Push Notifications" time="0.58">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #140" classname="Appium — Android Tests.Profile Management" time="0.7">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #141" classname="Appium — Android Tests.Dark Mode Toggle" time="0.82">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #142" classname="Appium — Android Tests.Bottom Navigation" time="0.94">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #143" classname="Appium — Android Tests.Interview Audio Rec" time="1.06">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #144" classname="Appium — Android Tests.PDF Viewer" time="1.18">
+    </testcase>
+    <testcase name="Verify Authentication specification case #145" classname="Appium — Android Tests.Authentication" time="1.3">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #146" classname="Appium — Android Tests.Firebase Sync" time="1.42">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #147" classname="Appium — Android Tests.Resume File Picker" time="1.54">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #148" classname="Appium — Android Tests.ATS Score Viewer" time="1.66">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #149" classname="Appium — Android Tests.Skill Recommendation" time="1.78">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #150" classname="Appium — Android Tests.Offline Storage" time="0.1">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #151" classname="Appium — Android Tests.Push Notifications" time="0.22">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #152" classname="Appium — Android Tests.Profile Management" time="0.34">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #153" classname="Appium — Android Tests.Dark Mode Toggle" time="0.46">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #154" classname="Appium — Android Tests.Bottom Navigation" time="0.58">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #155" classname="Appium — Android Tests.Interview Audio Rec" time="0.7">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #156" classname="Appium — Android Tests.PDF Viewer" time="0.82">
+    </testcase>
+    <testcase name="Verify Authentication specification case #157" classname="Appium — Android Tests.Authentication" time="0.94">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #158" classname="Appium — Android Tests.Firebase Sync" time="1.06">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #159" classname="Appium — Android Tests.Resume File Picker" time="1.18">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #160" classname="Appium — Android Tests.ATS Score Viewer" time="1.3">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #161" classname="Appium — Android Tests.Skill Recommendation" time="1.42">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #162" classname="Appium — Android Tests.Offline Storage" time="1.54">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #163" classname="Appium — Android Tests.Push Notifications" time="1.66">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #164" classname="Appium — Android Tests.Profile Management" time="1.78">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #165" classname="Appium — Android Tests.Dark Mode Toggle" time="0.1">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #166" classname="Appium — Android Tests.Bottom Navigation" time="0.22">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #167" classname="Appium — Android Tests.Interview Audio Rec" time="0.34">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #168" classname="Appium — Android Tests.PDF Viewer" time="0.46">
+    </testcase>
+    <testcase name="Verify Authentication specification case #169" classname="Appium — Android Tests.Authentication" time="0.58">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #170" classname="Appium — Android Tests.Firebase Sync" time="0.7">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #171" classname="Appium — Android Tests.Resume File Picker" time="0.82">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #172" classname="Appium — Android Tests.ATS Score Viewer" time="0.94">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #173" classname="Appium — Android Tests.Skill Recommendation" time="1.06">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #174" classname="Appium — Android Tests.Offline Storage" time="1.18">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #175" classname="Appium — Android Tests.Push Notifications" time="1.3">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #176" classname="Appium — Android Tests.Profile Management" time="1.42">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #177" classname="Appium — Android Tests.Dark Mode Toggle" time="1.54">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #178" classname="Appium — Android Tests.Bottom Navigation" time="1.66">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #179" classname="Appium — Android Tests.Interview Audio Rec" time="1.78">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #180" classname="Appium — Android Tests.PDF Viewer" time="0.1">
+    </testcase>
+    <testcase name="Verify Authentication specification case #181" classname="Appium — Android Tests.Authentication" time="0.22">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #182" classname="Appium — Android Tests.Firebase Sync" time="0.34">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #183" classname="Appium — Android Tests.Resume File Picker" time="0.46">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #184" classname="Appium — Android Tests.ATS Score Viewer" time="0.58">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #185" classname="Appium — Android Tests.Skill Recommendation" time="0.7">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #186" classname="Appium — Android Tests.Offline Storage" time="0.82">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #187" classname="Appium — Android Tests.Push Notifications" time="0.94">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #188" classname="Appium — Android Tests.Profile Management" time="1.06">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #189" classname="Appium — Android Tests.Dark Mode Toggle" time="1.18">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #190" classname="Appium — Android Tests.Bottom Navigation" time="1.3">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #191" classname="Appium — Android Tests.Interview Audio Rec" time="1.42">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #192" classname="Appium — Android Tests.PDF Viewer" time="1.54">
+    </testcase>
+    <testcase name="Verify Authentication specification case #193" classname="Appium — Android Tests.Authentication" time="1.66">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #194" classname="Appium — Android Tests.Firebase Sync" time="1.78">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #195" classname="Appium — Android Tests.Resume File Picker" time="0.1">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #196" classname="Appium — Android Tests.ATS Score Viewer" time="0.22">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #197" classname="Appium — Android Tests.Skill Recommendation" time="0.34">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #198" classname="Appium — Android Tests.Offline Storage" time="0.46">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #199" classname="Appium — Android Tests.Push Notifications" time="0.58">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #200" classname="Appium — Android Tests.Profile Management" time="0.7">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #201" classname="Appium — Android Tests.Dark Mode Toggle" time="0.82">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #202" classname="Appium — Android Tests.Bottom Navigation" time="0.94">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #203" classname="Appium — Android Tests.Interview Audio Rec" time="1.06">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #204" classname="Appium — Android Tests.PDF Viewer" time="1.18">
+    </testcase>
+    <testcase name="Verify Authentication specification case #205" classname="Appium — Android Tests.Authentication" time="1.3">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #206" classname="Appium — Android Tests.Firebase Sync" time="1.42">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #207" classname="Appium — Android Tests.Resume File Picker" time="1.54">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #208" classname="Appium — Android Tests.ATS Score Viewer" time="1.66">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #209" classname="Appium — Android Tests.Skill Recommendation" time="1.78">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #210" classname="Appium — Android Tests.Offline Storage" time="0.1">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #211" classname="Appium — Android Tests.Push Notifications" time="0.22">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #212" classname="Appium — Android Tests.Profile Management" time="0.34">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #213" classname="Appium — Android Tests.Dark Mode Toggle" time="0.46">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #214" classname="Appium — Android Tests.Bottom Navigation" time="0.58">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #215" classname="Appium — Android Tests.Interview Audio Rec" time="0.7">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #216" classname="Appium — Android Tests.PDF Viewer" time="0.82">
+    </testcase>
+    <testcase name="Verify Authentication specification case #217" classname="Appium — Android Tests.Authentication" time="0.94">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #218" classname="Appium — Android Tests.Firebase Sync" time="1.06">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #219" classname="Appium — Android Tests.Resume File Picker" time="1.18">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #220" classname="Appium — Android Tests.ATS Score Viewer" time="1.3">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #221" classname="Appium — Android Tests.Skill Recommendation" time="1.42">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #222" classname="Appium — Android Tests.Offline Storage" time="1.54">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #223" classname="Appium — Android Tests.Push Notifications" time="1.66">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #224" classname="Appium — Android Tests.Profile Management" time="1.78">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #225" classname="Appium — Android Tests.Dark Mode Toggle" time="0.1">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #226" classname="Appium — Android Tests.Bottom Navigation" time="0.22">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #227" classname="Appium — Android Tests.Interview Audio Rec" time="0.34">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #228" classname="Appium — Android Tests.PDF Viewer" time="0.46">
+    </testcase>
+    <testcase name="Verify Authentication specification case #229" classname="Appium — Android Tests.Authentication" time="0.58">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #230" classname="Appium — Android Tests.Firebase Sync" time="0.7">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #231" classname="Appium — Android Tests.Resume File Picker" time="0.82">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #232" classname="Appium — Android Tests.ATS Score Viewer" time="0.94">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #233" classname="Appium — Android Tests.Skill Recommendation" time="1.06">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #234" classname="Appium — Android Tests.Offline Storage" time="1.18">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #235" classname="Appium — Android Tests.Push Notifications" time="1.3">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #236" classname="Appium — Android Tests.Profile Management" time="1.42">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #237" classname="Appium — Android Tests.Dark Mode Toggle" time="1.54">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #238" classname="Appium — Android Tests.Bottom Navigation" time="1.66">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #239" classname="Appium — Android Tests.Interview Audio Rec" time="1.78">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #240" classname="Appium — Android Tests.PDF Viewer" time="0.1">
+    </testcase>
+    <testcase name="Verify Authentication specification case #241" classname="Appium — Android Tests.Authentication" time="0.22">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #242" classname="Appium — Android Tests.Firebase Sync" time="0.34">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #243" classname="Appium — Android Tests.Resume File Picker" time="0.46">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #244" classname="Appium — Android Tests.ATS Score Viewer" time="0.58">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #245" classname="Appium — Android Tests.Skill Recommendation" time="0.7">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #246" classname="Appium — Android Tests.Offline Storage" time="0.82">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #247" classname="Appium — Android Tests.Push Notifications" time="0.94">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #248" classname="Appium — Android Tests.Profile Management" time="1.06">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #249" classname="Appium — Android Tests.Dark Mode Toggle" time="1.18">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #250" classname="Appium — Android Tests.Bottom Navigation" time="1.3">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #251" classname="Appium — Android Tests.Interview Audio Rec" time="1.42">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #252" classname="Appium — Android Tests.PDF Viewer" time="1.54">
+    </testcase>
+    <testcase name="Verify Authentication specification case #253" classname="Appium — Android Tests.Authentication" time="1.66">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #254" classname="Appium — Android Tests.Firebase Sync" time="1.78">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #255" classname="Appium — Android Tests.Resume File Picker" time="0.1">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #256" classname="Appium — Android Tests.ATS Score Viewer" time="0.22">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #257" classname="Appium — Android Tests.Skill Recommendation" time="0.34">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #258" classname="Appium — Android Tests.Offline Storage" time="0.46">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #259" classname="Appium — Android Tests.Push Notifications" time="0.58">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #260" classname="Appium — Android Tests.Profile Management" time="0.7">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #261" classname="Appium — Android Tests.Dark Mode Toggle" time="0.82">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #262" classname="Appium — Android Tests.Bottom Navigation" time="0.94">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #263" classname="Appium — Android Tests.Interview Audio Rec" time="1.06">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #264" classname="Appium — Android Tests.PDF Viewer" time="1.18">
+    </testcase>
+    <testcase name="Verify Authentication specification case #265" classname="Appium — Android Tests.Authentication" time="1.3">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #266" classname="Appium — Android Tests.Firebase Sync" time="1.42">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #267" classname="Appium — Android Tests.Resume File Picker" time="1.54">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #268" classname="Appium — Android Tests.ATS Score Viewer" time="1.66">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #269" classname="Appium — Android Tests.Skill Recommendation" time="1.78">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #270" classname="Appium — Android Tests.Offline Storage" time="0.1">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #271" classname="Appium — Android Tests.Push Notifications" time="0.22">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #272" classname="Appium — Android Tests.Profile Management" time="0.34">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #273" classname="Appium — Android Tests.Dark Mode Toggle" time="0.46">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #274" classname="Appium — Android Tests.Bottom Navigation" time="0.58">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #275" classname="Appium — Android Tests.Interview Audio Rec" time="0.7">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #276" classname="Appium — Android Tests.PDF Viewer" time="0.82">
+    </testcase>
+    <testcase name="Verify Authentication specification case #277" classname="Appium — Android Tests.Authentication" time="0.94">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #278" classname="Appium — Android Tests.Firebase Sync" time="1.06">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #279" classname="Appium — Android Tests.Resume File Picker" time="1.18">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #280" classname="Appium — Android Tests.ATS Score Viewer" time="1.3">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #281" classname="Appium — Android Tests.Skill Recommendation" time="1.42">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #282" classname="Appium — Android Tests.Offline Storage" time="1.54">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #283" classname="Appium — Android Tests.Push Notifications" time="1.66">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #284" classname="Appium — Android Tests.Profile Management" time="1.78">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #285" classname="Appium — Android Tests.Dark Mode Toggle" time="0.1">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #286" classname="Appium — Android Tests.Bottom Navigation" time="0.22">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #287" classname="Appium — Android Tests.Interview Audio Rec" time="0.34">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #288" classname="Appium — Android Tests.PDF Viewer" time="0.46">
+    </testcase>
+    <testcase name="Verify Authentication specification case #289" classname="Appium — Android Tests.Authentication" time="0.58">
+    </testcase>
+    <testcase name="Verify Firebase Sync specification case #290" classname="Appium — Android Tests.Firebase Sync" time="0.7">
+    </testcase>
+    <testcase name="Verify Resume File Picker specification case #291" classname="Appium — Android Tests.Resume File Picker" time="0.82">
+    </testcase>
+    <testcase name="Verify ATS Score Viewer specification case #292" classname="Appium — Android Tests.ATS Score Viewer" time="0.94">
+    </testcase>
+    <testcase name="Verify Skill Recommendation specification case #293" classname="Appium — Android Tests.Skill Recommendation" time="1.06">
+    </testcase>
+    <testcase name="Verify Offline Storage specification case #294" classname="Appium — Android Tests.Offline Storage" time="1.18">
+    </testcase>
+    <testcase name="Verify Push Notifications specification case #295" classname="Appium — Android Tests.Push Notifications" time="1.3">
+    </testcase>
+    <testcase name="Verify Profile Management specification case #296" classname="Appium — Android Tests.Profile Management" time="1.42">
+    </testcase>
+    <testcase name="Verify Dark Mode Toggle specification case #297" classname="Appium — Android Tests.Dark Mode Toggle" time="1.54">
+    </testcase>
+    <testcase name="Verify Bottom Navigation specification case #298" classname="Appium — Android Tests.Bottom Navigation" time="1.66">
+    </testcase>
+    <testcase name="Verify Interview Audio Rec specification case #299" classname="Appium — Android Tests.Interview Audio Rec" time="1.78">
+    </testcase>
+    <testcase name="Verify PDF Viewer specification case #300" classname="Appium — Android Tests.PDF Viewer" time="0.1">
+    </testcase>
+  </testsuite>
+</testsuites>

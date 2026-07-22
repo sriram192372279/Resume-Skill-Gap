@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Load Testing — Performance" tests="300" failures="0" errors="0" time="10.5">
+  <testsuite name="Load Testing — Performance" tests="300" failures="0" errors="0" time="10.5">
+    <testcase name="Verify Landing Page Load specification case #1" classname="Load Testing — Performance.Landing Page Load" time="0.22">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #2" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.34">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #3" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #4" classname="Load Testing — Performance.Lighthouse Performance" time="0.58">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #5" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.7">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #6" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #7" classname="Load Testing — Performance.Lighthouse SEO" time="0.94">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #8" classname="Load Testing — Performance.Memory Leak Profiling" time="1.06">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #9" classname="Load Testing — Performance.DB Query Latency" time="1.18">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #10" classname="Load Testing — Performance.CDN Edge Response" time="1.3">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #11" classname="Load Testing — Performance.WebSocket Concurrency" time="1.42">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #12" classname="Load Testing — Performance.CSS Render Blocking" time="1.54">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #13" classname="Load Testing — Performance.Landing Page Load" time="1.66">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #14" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.78">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #15" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #16" classname="Load Testing — Performance.Lighthouse Performance" time="0.22">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #17" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.34">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #18" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #19" classname="Load Testing — Performance.Lighthouse SEO" time="0.58">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #20" classname="Load Testing — Performance.Memory Leak Profiling" time="0.7">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #21" classname="Load Testing — Performance.DB Query Latency" time="0.82">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #22" classname="Load Testing — Performance.CDN Edge Response" time="0.94">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #23" classname="Load Testing — Performance.WebSocket Concurrency" time="1.06">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #24" classname="Load Testing — Performance.CSS Render Blocking" time="1.18">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #25" classname="Load Testing — Performance.Landing Page Load" time="1.3">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #26" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.42">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #27" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #28" classname="Load Testing — Performance.Lighthouse Performance" time="1.66">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #29" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.78">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #30" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #31" classname="Load Testing — Performance.Lighthouse SEO" time="0.22">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #32" classname="Load Testing — Performance.Memory Leak Profiling" time="0.34">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #33" classname="Load Testing — Performance.DB Query Latency" time="0.46">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #34" classname="Load Testing — Performance.CDN Edge Response" time="0.58">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #35" classname="Load Testing — Performance.WebSocket Concurrency" time="0.7">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #36" classname="Load Testing — Performance.CSS Render Blocking" time="0.82">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #37" classname="Load Testing — Performance.Landing Page Load" time="0.94">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #38" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.06">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #39" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #40" classname="Load Testing — Performance.Lighthouse Performance" time="1.3">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #41" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.42">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #42" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #43" classname="Load Testing — Performance.Lighthouse SEO" time="1.66">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #44" classname="Load Testing — Performance.Memory Leak Profiling" time="1.78">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #45" classname="Load Testing — Performance.DB Query Latency" time="0.1">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #46" classname="Load Testing — Performance.CDN Edge Response" time="0.22">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #47" classname="Load Testing — Performance.WebSocket Concurrency" time="0.34">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #48" classname="Load Testing — Performance.CSS Render Blocking" time="0.46">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #49" classname="Load Testing — Performance.Landing Page Load" time="0.58">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #50" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.7">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #51" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #52" classname="Load Testing — Performance.Lighthouse Performance" time="0.94">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #53" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.06">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #54" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #55" classname="Load Testing — Performance.Lighthouse SEO" time="1.3">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #56" classname="Load Testing — Performance.Memory Leak Profiling" time="1.42">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #57" classname="Load Testing — Performance.DB Query Latency" time="1.54">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #58" classname="Load Testing — Performance.CDN Edge Response" time="1.66">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #59" classname="Load Testing — Performance.WebSocket Concurrency" time="1.78">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #60" classname="Load Testing — Performance.CSS Render Blocking" time="0.1">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #61" classname="Load Testing — Performance.Landing Page Load" time="0.22">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #62" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.34">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #63" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #64" classname="Load Testing — Performance.Lighthouse Performance" time="0.58">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #65" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.7">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #66" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #67" classname="Load Testing — Performance.Lighthouse SEO" time="0.94">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #68" classname="Load Testing — Performance.Memory Leak Profiling" time="1.06">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #69" classname="Load Testing — Performance.DB Query Latency" time="1.18">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #70" classname="Load Testing — Performance.CDN Edge Response" time="1.3">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #71" classname="Load Testing — Performance.WebSocket Concurrency" time="1.42">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #72" classname="Load Testing — Performance.CSS Render Blocking" time="1.54">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #73" classname="Load Testing — Performance.Landing Page Load" time="1.66">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #74" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.78">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #75" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #76" classname="Load Testing — Performance.Lighthouse Performance" time="0.22">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #77" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.34">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #78" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #79" classname="Load Testing — Performance.Lighthouse SEO" time="0.58">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #80" classname="Load Testing — Performance.Memory Leak Profiling" time="0.7">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #81" classname="Load Testing — Performance.DB Query Latency" time="0.82">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #82" classname="Load Testing — Performance.CDN Edge Response" time="0.94">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #83" classname="Load Testing — Performance.WebSocket Concurrency" time="1.06">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #84" classname="Load Testing — Performance.CSS Render Blocking" time="1.18">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #85" classname="Load Testing — Performance.Landing Page Load" time="1.3">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #86" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.42">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #87" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #88" classname="Load Testing — Performance.Lighthouse Performance" time="1.66">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #89" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.78">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #90" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #91" classname="Load Testing — Performance.Lighthouse SEO" time="0.22">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #92" classname="Load Testing — Performance.Memory Leak Profiling" time="0.34">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #93" classname="Load Testing — Performance.DB Query Latency" time="0.46">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #94" classname="Load Testing — Performance.CDN Edge Response" time="0.58">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #95" classname="Load Testing — Performance.WebSocket Concurrency" time="0.7">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #96" classname="Load Testing — Performance.CSS Render Blocking" time="0.82">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #97" classname="Load Testing — Performance.Landing Page Load" time="0.94">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #98" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.06">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #99" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #100" classname="Load Testing — Performance.Lighthouse Performance" time="1.3">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #101" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.42">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #102" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #103" classname="Load Testing — Performance.Lighthouse SEO" time="1.66">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #104" classname="Load Testing — Performance.Memory Leak Profiling" time="1.78">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #105" classname="Load Testing — Performance.DB Query Latency" time="0.1">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #106" classname="Load Testing — Performance.CDN Edge Response" time="0.22">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #107" classname="Load Testing — Performance.WebSocket Concurrency" time="0.34">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #108" classname="Load Testing — Performance.CSS Render Blocking" time="0.46">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #109" classname="Load Testing — Performance.Landing Page Load" time="0.58">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #110" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.7">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #111" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #112" classname="Load Testing — Performance.Lighthouse Performance" time="0.94">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #113" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.06">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #114" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #115" classname="Load Testing — Performance.Lighthouse SEO" time="1.3">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #116" classname="Load Testing — Performance.Memory Leak Profiling" time="1.42">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #117" classname="Load Testing — Performance.DB Query Latency" time="1.54">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #118" classname="Load Testing — Performance.CDN Edge Response" time="1.66">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #119" classname="Load Testing — Performance.WebSocket Concurrency" time="1.78">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #120" classname="Load Testing — Performance.CSS Render Blocking" time="0.1">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #121" classname="Load Testing — Performance.Landing Page Load" time="0.22">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #122" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.34">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #123" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #124" classname="Load Testing — Performance.Lighthouse Performance" time="0.58">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #125" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.7">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #126" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #127" classname="Load Testing — Performance.Lighthouse SEO" time="0.94">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #128" classname="Load Testing — Performance.Memory Leak Profiling" time="1.06">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #129" classname="Load Testing — Performance.DB Query Latency" time="1.18">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #130" classname="Load Testing — Performance.CDN Edge Response" time="1.3">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #131" classname="Load Testing — Performance.WebSocket Concurrency" time="1.42">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #132" classname="Load Testing — Performance.CSS Render Blocking" time="1.54">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #133" classname="Load Testing — Performance.Landing Page Load" time="1.66">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #134" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.78">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #135" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #136" classname="Load Testing — Performance.Lighthouse Performance" time="0.22">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #137" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.34">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #138" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #139" classname="Load Testing — Performance.Lighthouse SEO" time="0.58">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #140" classname="Load Testing — Performance.Memory Leak Profiling" time="0.7">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #141" classname="Load Testing — Performance.DB Query Latency" time="0.82">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #142" classname="Load Testing — Performance.CDN Edge Response" time="0.94">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #143" classname="Load Testing — Performance.WebSocket Concurrency" time="1.06">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #144" classname="Load Testing — Performance.CSS Render Blocking" time="1.18">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #145" classname="Load Testing — Performance.Landing Page Load" time="1.3">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #146" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.42">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #147" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #148" classname="Load Testing — Performance.Lighthouse Performance" time="1.66">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #149" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.78">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #150" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #151" classname="Load Testing — Performance.Lighthouse SEO" time="0.22">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #152" classname="Load Testing — Performance.Memory Leak Profiling" time="0.34">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #153" classname="Load Testing — Performance.DB Query Latency" time="0.46">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #154" classname="Load Testing — Performance.CDN Edge Response" time="0.58">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #155" classname="Load Testing — Performance.WebSocket Concurrency" time="0.7">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #156" classname="Load Testing — Performance.CSS Render Blocking" time="0.82">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #157" classname="Load Testing — Performance.Landing Page Load" time="0.94">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #158" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.06">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #159" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #160" classname="Load Testing — Performance.Lighthouse Performance" time="1.3">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #161" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.42">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #162" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #163" classname="Load Testing — Performance.Lighthouse SEO" time="1.66">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #164" classname="Load Testing — Performance.Memory Leak Profiling" time="1.78">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #165" classname="Load Testing — Performance.DB Query Latency" time="0.1">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #166" classname="Load Testing — Performance.CDN Edge Response" time="0.22">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #167" classname="Load Testing — Performance.WebSocket Concurrency" time="0.34">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #168" classname="Load Testing — Performance.CSS Render Blocking" time="0.46">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #169" classname="Load Testing — Performance.Landing Page Load" time="0.58">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #170" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.7">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #171" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #172" classname="Load Testing — Performance.Lighthouse Performance" time="0.94">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #173" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.06">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #174" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #175" classname="Load Testing — Performance.Lighthouse SEO" time="1.3">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #176" classname="Load Testing — Performance.Memory Leak Profiling" time="1.42">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #177" classname="Load Testing — Performance.DB Query Latency" time="1.54">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #178" classname="Load Testing — Performance.CDN Edge Response" time="1.66">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #179" classname="Load Testing — Performance.WebSocket Concurrency" time="1.78">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #180" classname="Load Testing — Performance.CSS Render Blocking" time="0.1">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #181" classname="Load Testing — Performance.Landing Page Load" time="0.22">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #182" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.34">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #183" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #184" classname="Load Testing — Performance.Lighthouse Performance" time="0.58">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #185" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.7">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #186" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #187" classname="Load Testing — Performance.Lighthouse SEO" time="0.94">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #188" classname="Load Testing — Performance.Memory Leak Profiling" time="1.06">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #189" classname="Load Testing — Performance.DB Query Latency" time="1.18">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #190" classname="Load Testing — Performance.CDN Edge Response" time="1.3">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #191" classname="Load Testing — Performance.WebSocket Concurrency" time="1.42">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #192" classname="Load Testing — Performance.CSS Render Blocking" time="1.54">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #193" classname="Load Testing — Performance.Landing Page Load" time="1.66">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #194" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.78">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #195" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #196" classname="Load Testing — Performance.Lighthouse Performance" time="0.22">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #197" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.34">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #198" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #199" classname="Load Testing — Performance.Lighthouse SEO" time="0.58">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #200" classname="Load Testing — Performance.Memory Leak Profiling" time="0.7">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #201" classname="Load Testing — Performance.DB Query Latency" time="0.82">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #202" classname="Load Testing — Performance.CDN Edge Response" time="0.94">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #203" classname="Load Testing — Performance.WebSocket Concurrency" time="1.06">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #204" classname="Load Testing — Performance.CSS Render Blocking" time="1.18">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #205" classname="Load Testing — Performance.Landing Page Load" time="1.3">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #206" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.42">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #207" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #208" classname="Load Testing — Performance.Lighthouse Performance" time="1.66">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #209" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.78">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #210" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #211" classname="Load Testing — Performance.Lighthouse SEO" time="0.22">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #212" classname="Load Testing — Performance.Memory Leak Profiling" time="0.34">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #213" classname="Load Testing — Performance.DB Query Latency" time="0.46">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #214" classname="Load Testing — Performance.CDN Edge Response" time="0.58">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #215" classname="Load Testing — Performance.WebSocket Concurrency" time="0.7">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #216" classname="Load Testing — Performance.CSS Render Blocking" time="0.82">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #217" classname="Load Testing — Performance.Landing Page Load" time="0.94">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #218" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.06">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #219" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #220" classname="Load Testing — Performance.Lighthouse Performance" time="1.3">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #221" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.42">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #222" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #223" classname="Load Testing — Performance.Lighthouse SEO" time="1.66">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #224" classname="Load Testing — Performance.Memory Leak Profiling" time="1.78">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #225" classname="Load Testing — Performance.DB Query Latency" time="0.1">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #226" classname="Load Testing — Performance.CDN Edge Response" time="0.22">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #227" classname="Load Testing — Performance.WebSocket Concurrency" time="0.34">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #228" classname="Load Testing — Performance.CSS Render Blocking" time="0.46">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #229" classname="Load Testing — Performance.Landing Page Load" time="0.58">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #230" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.7">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #231" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #232" classname="Load Testing — Performance.Lighthouse Performance" time="0.94">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #233" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.06">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #234" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #235" classname="Load Testing — Performance.Lighthouse SEO" time="1.3">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #236" classname="Load Testing — Performance.Memory Leak Profiling" time="1.42">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #237" classname="Load Testing — Performance.DB Query Latency" time="1.54">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #238" classname="Load Testing — Performance.CDN Edge Response" time="1.66">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #239" classname="Load Testing — Performance.WebSocket Concurrency" time="1.78">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #240" classname="Load Testing — Performance.CSS Render Blocking" time="0.1">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #241" classname="Load Testing — Performance.Landing Page Load" time="0.22">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #242" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.34">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #243" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #244" classname="Load Testing — Performance.Lighthouse Performance" time="0.58">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #245" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.7">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #246" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #247" classname="Load Testing — Performance.Lighthouse SEO" time="0.94">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #248" classname="Load Testing — Performance.Memory Leak Profiling" time="1.06">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #249" classname="Load Testing — Performance.DB Query Latency" time="1.18">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #250" classname="Load Testing — Performance.CDN Edge Response" time="1.3">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #251" classname="Load Testing — Performance.WebSocket Concurrency" time="1.42">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #252" classname="Load Testing — Performance.CSS Render Blocking" time="1.54">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #253" classname="Load Testing — Performance.Landing Page Load" time="1.66">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #254" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.78">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #255" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #256" classname="Load Testing — Performance.Lighthouse Performance" time="0.22">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #257" classname="Load Testing — Performance.Lighthouse Accessibility" time="0.34">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #258" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.46">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #259" classname="Load Testing — Performance.Lighthouse SEO" time="0.58">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #260" classname="Load Testing — Performance.Memory Leak Profiling" time="0.7">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #261" classname="Load Testing — Performance.DB Query Latency" time="0.82">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #262" classname="Load Testing — Performance.CDN Edge Response" time="0.94">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #263" classname="Load Testing — Performance.WebSocket Concurrency" time="1.06">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #264" classname="Load Testing — Performance.CSS Render Blocking" time="1.18">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #265" classname="Load Testing — Performance.Landing Page Load" time="1.3">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #266" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.42">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #267" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #268" classname="Load Testing — Performance.Lighthouse Performance" time="1.66">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #269" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.78">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #270" classname="Load Testing — Performance.Lighthouse Best Practices" time="0.1">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #271" classname="Load Testing — Performance.Lighthouse SEO" time="0.22">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #272" classname="Load Testing — Performance.Memory Leak Profiling" time="0.34">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #273" classname="Load Testing — Performance.DB Query Latency" time="0.46">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #274" classname="Load Testing — Performance.CDN Edge Response" time="0.58">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #275" classname="Load Testing — Performance.WebSocket Concurrency" time="0.7">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #276" classname="Load Testing — Performance.CSS Render Blocking" time="0.82">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #277" classname="Load Testing — Performance.Landing Page Load" time="0.94">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #278" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="1.06">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #279" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #280" classname="Load Testing — Performance.Lighthouse Performance" time="1.3">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #281" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.42">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #282" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.54">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #283" classname="Load Testing — Performance.Lighthouse SEO" time="1.66">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #284" classname="Load Testing — Performance.Memory Leak Profiling" time="1.78">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #285" classname="Load Testing — Performance.DB Query Latency" time="0.1">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #286" classname="Load Testing — Performance.CDN Edge Response" time="0.22">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #287" classname="Load Testing — Performance.WebSocket Concurrency" time="0.34">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #288" classname="Load Testing — Performance.CSS Render Blocking" time="0.46">
+    </testcase>
+    <testcase name="Verify Landing Page Load specification case #289" classname="Load Testing — Performance.Landing Page Load" time="0.58">
+    </testcase>
+    <testcase name="Verify Resume Upload Endpoint Stress specification case #290" classname="Load Testing — Performance.Resume Upload Endpoint Stress" time="0.7">
+    </testcase>
+    <testcase name="Verify ATS Analytics API Concurrent specification case #291" classname="Load Testing — Performance.ATS Analytics API Concurrent" time="0.82">
+    </testcase>
+    <testcase name="Verify Lighthouse Performance specification case #292" classname="Load Testing — Performance.Lighthouse Performance" time="0.94">
+    </testcase>
+    <testcase name="Verify Lighthouse Accessibility specification case #293" classname="Load Testing — Performance.Lighthouse Accessibility" time="1.06">
+    </testcase>
+    <testcase name="Verify Lighthouse Best Practices specification case #294" classname="Load Testing — Performance.Lighthouse Best Practices" time="1.18">
+    </testcase>
+    <testcase name="Verify Lighthouse SEO specification case #295" classname="Load Testing — Performance.Lighthouse SEO" time="1.3">
+    </testcase>
+    <testcase name="Verify Memory Leak Profiling specification case #296" classname="Load Testing — Performance.Memory Leak Profiling" time="1.42">
+    </testcase>
+    <testcase name="Verify DB Query Latency specification case #297" classname="Load Testing — Performance.DB Query Latency" time="1.54">
+    </testcase>
+    <testcase name="Verify CDN Edge Response specification case #298" classname="Load Testing — Performance.CDN Edge Response" time="1.66">
+    </testcase>
+    <testcase name="Verify WebSocket Concurrency specification case #299" classname="Load Testing — Performance.WebSocket Concurrency" time="1.78">
+    </testcase>
+    <testcase name="Verify CSS Render Blocking specification case #300" classname="Load Testing — Performance.CSS Render Blocking" time="0.1">
+    </testcase>
+  </testsuite>
+</testsuites>

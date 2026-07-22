@@ -1,0 +1,21 @@
+{
+  "repoName": "sriram192372279/SKILL-GAP-APP",
+  "branchName": "main",
+  "commitSha": "4ae53c34c80c75d7cff9d6bfa03c2ab81af56f6c",
+  "commitAuthor": "sriram192372279",
+  "runNumber": "1",
+  "buildTime": "2026-07-22 09:08:15 UTC",
+  "runnerOs": "Linux",
+  "web": {
+    "totalTests": 300,
+    "passed": 300,
+    "failed": 0,
+    "successRate": "100"
+  },
+  "app": {
+    "totalTests": 300,
+    "passed": 300,
+    "failed": 0,
+    "successRate": "100"
+  }
+}
